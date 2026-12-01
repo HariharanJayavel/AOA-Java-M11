@@ -23,9 +23,9 @@ An integer n is a power of two, if there exists an integer x such that n == 2x.
 ## Program:
 ```
 /*
-Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Program to check if an integer is a power of two
+Developed by: HARIHARAN J
+Register Number: 212223240047
 */
 import java.util.Scanner;
 public class Solution {

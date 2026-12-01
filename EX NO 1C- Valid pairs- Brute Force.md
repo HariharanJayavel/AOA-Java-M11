@@ -33,9 +33,9 @@ x if x >= 0.
 ## Program:
 ```
 /*
-Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Program to count valid pairs with absolute difference k using Brute Force
+Developed by: HARIHARAN J
+Register Number: 212223240047
 */
 import java.util.Scanner;
 public class CountPairsWithDifference {

@@ -21,9 +21,9 @@ To Write a Java program that takes an integer input N from the user and prints a
 ## Program:
 ```
 /*
-Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Program to print numbers from 1 to N
+Developed by: HARIHARAN J
+Register Number: 212223240047
 */
 import java.util.Scanner;
 public class PrintNumbers {

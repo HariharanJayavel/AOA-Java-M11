@@ -23,9 +23,9 @@ Unlike traditional matrix multiplication which takes O(n3)O(n^3)O(n3) time, Stra
 ## Program:
 ```
 /*
-Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Program to multiply two matrices using Strassen's algorithm
+Developed by: HARIHARAN J
+Register Number: 212223240047
 */
 import java.util.Scanner;
 

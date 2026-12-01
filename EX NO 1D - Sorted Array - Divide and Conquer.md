@@ -29,9 +29,9 @@ The overall run time complexity should be O(log (m+n)).
 ## Program:
 ```
 /*
-Program to implement Reverse a String
-Developed by: MUKESH R
-Register Number: 212223240100
+Program to find the median of two sorted arrays using Divide and Conquer
+Developed by: HARIHARAN J
+Register Number: 212223240047
 */
 import java.util.Scanner;
 
